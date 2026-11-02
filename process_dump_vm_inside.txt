@@ -1,0 +1,140 @@
+UID          PID    PPID     LWP  C NLWP STIME TTY          TIME CMD
+root           1       0       1  0    1 15:02 ?        00:00:01 /usr/lib/systemd/systemd --switched-root --system --deserialize=48
+root           2       0       2  0    1 15:02 ?        00:00:00 [kthreadd]
+root           3       2       3  0    1 15:02 ?        00:00:00 [pool_workqueue_release]
+root           4       2       4  0    1 15:02 ?        00:00:00 [kworker/R-rcu_gp]
+root           5       2       5  0    1 15:02 ?        00:00:00 [kworker/R-sync_wq]
+root           6       2       6  0    1 15:02 ?        00:00:00 [kworker/R-kvfree_rcu_reclaim]
+root           7       2       7  0    1 15:02 ?        00:00:00 [kworker/R-slub_flushwq]
+root           8       2       8  0    1 15:02 ?        00:00:00 [kworker/R-netns]
+root           9       2       9  0    1 15:02 ?        00:00:00 [kworker/0:0-events]
+root          10       2      10  0    1 15:02 ?        00:00:00 [kworker/0:0H-kblockd]
+root          11       2      11  0    1 15:02 ?        00:00:00 [kworker/0:1-cgroup_release]
+root          12       2      12  0    1 15:02 ?        00:00:00 [kworker/u4:0-events_unbound]
+root          13       2      13  0    1 15:02 ?        00:00:00 [kworker/R-mm_percpu_wq]
+root          14       2      14  0    1 15:02 ?        00:00:00 [ksoftirqd/0]
+root          15       2      15  0    1 15:02 ?        00:00:00 [pr/ttyS0]
+root          16       2      16  0    1 15:02 ?        00:00:00 [rcu_preempt]
+root          17       2      17  0    1 15:02 ?        00:00:00 [rcu_exp_par_gp_kthread_worker/0]
+root          18       2      18  0    1 15:02 ?        00:00:00 [rcu_exp_gp_kthread_worker]
+root          19       2      19  0    1 15:02 ?        00:00:00 [migration/0]
+root          20       2      20  0    1 15:02 ?        00:00:00 [kprobe-optimizer]
+root          21       2      21  0    1 15:02 ?        00:00:00 [idle_inject/0]
+root          22       2      22  0    1 15:02 ?        00:00:00 [cpuhp/0]
+root          23       2      23  0    1 15:02 ?        00:00:00 [kdevtmpfs]
+root          24       2      24  0    1 15:02 ?        00:00:00 [kworker/R-inet_frag_wq]
+root          25       2      25  0    1 15:02 ?        00:00:00 [rcu_tasks_kthread]
+root          26       2      26  0    1 15:02 ?        00:00:00 [rcu_tasks_rude_kthread]
+root          27       2      27  0    1 15:02 ?        00:00:00 [kauditd]
+root          28       2      28  0    1 15:02 ?        00:00:00 [khungtaskd]
+root          29       2      29  0    1 15:02 ?        00:00:00 [oom_reaper]
+root          30       2      30  0    1 15:02 ?        00:00:00 [kworker/u4:1-flush-8:0]
+root          31       2      31  0    1 15:02 ?        00:00:00 [kworker/u4:2-flush-8:0]
+root          32       2      32  0    1 15:02 ?        00:00:00 [kworker/R-writeback]
+root          33       2      33  0    1 15:02 ?        00:00:00 [kcompactd0]
+root          34       2      34  0    1 15:02 ?        00:00:00 [ksmd]
+root          35       2      35  0    1 15:02 ?        00:00:00 [khugepaged]
+root          36       2      36  0    1 15:02 ?        00:00:00 [kworker/R-kblockd]
+root          37       2      37  0    1 15:02 ?        00:00:00 [kworker/R-blkcg_punt_bio]
+root          38       2      38  0    1 15:02 ?        00:00:00 [kworker/R-kintegrityd]
+root          39       2      39  0    1 15:02 ?        00:00:00 [irq/9-acpi]
+root          40       2      40  0    1 15:02 ?        00:00:00 [kworker/R-tpm_dev_wq]
+root          41       2      41  0    1 15:02 ?        00:00:00 [kworker/R-ata_sff]
+root          42       2      42  0    1 15:02 ?        00:00:00 [kworker/R-md_bitmap]
+root          43       2      43  0    1 15:02 ?        00:00:00 [kworker/R-md_llbitmap_io]
+root          44       2      44  0    1 15:02 ?        00:00:00 [kworker/R-md_llbitmap_unplug]
+root          45       2      45  0    1 15:02 ?        00:00:00 [kworker/R-edac-poller]
+root          46       2      46  0    1 15:02 ?        00:00:00 [kworker/R-devfreq_wq]
+root          47       2      47  0    1 15:02 ?        00:00:00 [watchdogd]
+root          48       2      48  0    1 15:02 ?        00:00:00 [kworker/R-quota_events_unbound]
+root          49       2      49  0    1 15:02 ?        00:00:00 [kswapd0]
+root          50       2      50  0    1 15:02 ?        00:00:00 [ecryptfs-kthread]
+root          51       2      51  0    1 15:02 ?        00:00:00 [kworker/R-kthrotld]
+root          52       2      52  0    1 15:02 ?        00:00:00 [kworker/R-acpi_thermal_pm]
+root          53       2      53  0    1 15:02 ?        00:00:00 [scsi_eh_0]
+root          54       2      54  0    1 15:02 ?        00:00:00 [kworker/R-scsi_tmf_0]
+root          55       2      55  0    1 15:02 ?        00:00:00 [scsi_eh_1]
+root          56       2      56  0    1 15:02 ?        00:00:00 [kworker/R-scsi_tmf_1]
+root          57       2      57  0    1 15:02 ?        00:00:00 [scsi_eh_2]
+root          58       2      58  0    1 15:02 ?        00:00:00 [kworker/R-scsi_tmf_2]
+root          59       2      59  0    1 15:02 ?        00:00:00 [kworker/u4:3-flush-8:0]
+root          60       2      60  0    1 15:02 ?        00:00:00 [kworker/u4:4-scsi_tmf_2]
+root          61       2      61  0    1 15:02 ?        00:00:00 [kworker/u4:5-ext4-rsv-conversion]
+root          62       2      62  0    1 15:02 ?        00:00:00 [kworker/u4:6-events_unbound]
+root          63       2      63  0    1 15:02 ?        00:00:00 [kworker/R-mld]
+root          64       2      64  0    1 15:02 ?        00:00:00 [kworker/R-ipv6_addrconf]
+root          65       2      65  0    1 15:02 ?        00:00:00 [kworker/R-kstrp]
+root          67       2      67  0    1 15:02 ?        00:00:00 [kworker/u5:0]
+root          70       2      70  0    1 15:02 ?        00:00:00 [kworker/0:1H]
+root          79       2      79  0    1 15:02 ?        00:00:00 [kworker/R-charger_manager]
+root         152       2     152  0    1 15:02 ?        00:00:00 [kworker/0:2-inode_switch_wbs]
+root         158       2     158  0    1 15:02 ?        00:00:00 [kworker/R-kmpathd]
+root         159       2     159  0    1 15:02 ?        00:00:00 [kworker/R-kmpath_handlerd]
+root         281       2     281  0    1 15:02 ?        00:00:00 [kworker/R-iscsi_conn_cleanup]
+root         285       2     285  0    1 15:02 ?        00:00:00 [kworker/R-tls-strp]
+root         287       2     287  0    1 15:02 ?        00:00:00 [kworker/R-cnic_wq]
+root         288       2     288  0    1 15:02 ?        00:00:00 [bnx2i_thread/0]
+root         394       2     394  0    1 15:02 ?        00:00:00 [kworker/R-cfg80211]
+root         493       2     493  0    1 15:02 ?        00:00:00 [jbd2/sda1-8]
+root         494       2     494  0    1 15:02 ?        00:00:00 [kworker/R-ext4-rsv-conversion]
+root         596       2     596  0    1 15:02 ?        00:00:00 [psimon]
+root         603       1     603  0    1 15:02 ?        00:00:00 /usr/lib/systemd/systemd-journald
+root         635       1     635  0    8 15:02 ?        00:00:00 /usr/sbin/multipathd -d -s
+root         635       1     640  0    8 15:02 ?        00:00:00 /usr/sbin/multipathd -d -s
+root         635       1     641  0    8 15:02 ?        00:00:00 /usr/sbin/multipathd -d -s
+root         635       1     642  0    8 15:02 ?        00:00:00 /usr/sbin/multipathd -d -s
+root         635       1     643  0    8 15:02 ?        00:00:00 /usr/sbin/multipathd -d -s
+root         635       1     644  0    8 15:02 ?        00:00:00 /usr/sbin/multipathd -d -s
+root         635       1     645  0    8 15:02 ?        00:00:00 /usr/sbin/multipathd -d -s
+root         635       1     646  0    8 15:02 ?        00:00:00 /usr/sbin/multipathd -d -s
+systemd+     650       1     650  0    1 15:02 ?        00:00:00 /usr/lib/systemd/systemd-resolved
+root         656       1     656  0    1 15:02 ?        00:00:00 /usr/lib/systemd/systemd-udevd
+root         659       2     659  0    1 15:02 ?        00:00:00 [psimon]
+root         712       2     712  0    1 15:02 ?        00:00:00 [card0-crtc0]
+root         761       2     761  0    1 15:02 ?        00:00:00 [kworker/0:3-events]
+root         766       2     766  0    1 15:02 ?        00:00:00 [jbd2/sda13-8]
+root         767       2     767  0    1 15:02 ?        00:00:00 [kworker/R-ext4-rsv-conversion]
+systemd+     972       1     972  0    1 15:02 ?        00:00:00 /usr/lib/systemd/systemd-networkd
+root        1045       1    1045  0    1 15:02 ?        00:00:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root        1047       1    1047  0    1 15:02 ?        00:00:00 /usr/sbin/cron -f -P
+message+    1048       1    1048  0    1 15:02 ?        00:00:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root        1057       1    1057  0    1 15:02 ?        00:00:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+polkitd     1058       1    1058  0    4 15:02 ?        00:00:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+polkitd     1058       1    1158  0    4 15:02 ?        00:00:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+polkitd     1058       1    1159  0    4 15:02 ?        00:00:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+polkitd     1058       1    1160  0    4 15:02 ?        00:00:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+root        1065       1    1065  0    1 15:02 ?        00:00:00 /usr/lib/systemd/systemd-logind
+root        1067       1    1067  0    7 15:02 ?        00:00:00 /usr/libexec/udisks2/udisksd
+root        1067       1    1093  0    7 15:02 ?        00:00:00 /usr/libexec/udisks2/udisksd
+root        1067       1    1100  0    7 15:02 ?        00:00:00 /usr/libexec/udisks2/udisksd
+root        1067       1    1105  0    7 15:02 ?        00:00:00 /usr/libexec/udisks2/udisksd
+root        1067       1    1178  0    7 15:02 ?        00:00:00 /usr/libexec/udisks2/udisksd
+root        1067       1    1179  0    7 15:02 ?        00:00:00 /usr/libexec/udisks2/udisksd
+root        1067       1    1251  0    7 15:02 ?        00:00:00 /usr/libexec/udisks2/udisksd
+root        1089       1    1089  0    1 15:02 ?        00:00:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root        1107       1    1107  0    1 15:02 ttyS0    00:00:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d --keep-baud 115200,57600,38400,9600 - vt220
+root        1112    1089    1112  0    1 15:02 ?        00:00:00 sshd-session: ubuntu [priv]
+root        1116       1    1116  0    1 15:02 tty1     00:00:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+_chrony     1129    1045    1129  0    1 15:02 ?        00:00:00 /usr/sbin/chronyd -n -F 1
+root        1133       1    1133  0    2 15:02 ?        00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        1133       1    1296  0    2 15:02 ?        00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+_chrony     1138    1129    1138  0    1 15:02 ?        00:00:00 /usr/sbin/chronyd -n -F 1
+root        1176       1    1176  0    4 15:02 ?        00:00:00 /usr/sbin/ModemManager
+root        1176       1    1232  0    4 15:02 ?        00:00:00 /usr/sbin/ModemManager
+root        1176       1    1243  0    4 15:02 ?        00:00:00 /usr/sbin/ModemManager
+root        1176       1    1246  0    4 15:02 ?        00:00:00 /usr/sbin/ModemManager
+ubuntu      1182       1    1182  0    1 15:02 ?        00:00:00 /usr/lib/systemd/systemd --user
+ubuntu      1186    1182    1186  0    1 15:02 ?        00:00:00 (sd-pam)
+syslog      1225       1    1225  0    4 15:02 ?        00:00:00 /usr/sbin/rsyslogd -n -iNONE
+syslog      1225       1    1261  0    4 15:02 ?        00:00:00 /usr/sbin/rsyslogd -n -iNONE
+syslog      1225       1    1262  0    4 15:02 ?        00:00:00 /usr/sbin/rsyslogd -n -iNONE
+syslog      1225       1    1263  0    4 15:02 ?        00:00:00 /usr/sbin/rsyslogd -n -iNONE
+ubuntu      1372    1112    1372  0    1 15:02 ?        00:00:00 sshd-session: ubuntu
+root        1614       1    1614  0    4 15:03 ?        00:00:00 /usr/libexec/packagekitd
+root        1614       1    1615  0    4 15:03 ?        00:00:00 /usr/libexec/packagekitd
+root        1614       1    1616  0    4 15:03 ?        00:00:00 /usr/libexec/packagekitd
+root        1614       1    1617  0    4 15:03 ?        00:00:00 /usr/libexec/packagekitd
+root        1983    1089    1983  0    1 15:07 ?        00:00:00 sshd-session: ubuntu [priv]
+ubuntu      2039    1983    2039  0    1 15:07 ?        00:00:00 sshd-session: ubuntu@pts/0
+ubuntu      2040    2039    2040  0    1 15:07 pts/0    00:00:00 bash -c ps -efL > /home/ubuntu/dump.txt
+ubuntu      2041    2040    2041  0    1 15:07 pts/0    00:00:00 ps -efL
