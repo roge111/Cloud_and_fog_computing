@@ -1,0 +1,20 @@
+services:
+  app-node:
+    image: hashicorp/http-echo:latest
+    command: ["-text=Hello from Swarm! Container ID: {{.Container.ID}}"]
+    ports:
+      - target: 5678
+        published: 8080
+        protocol: tcp
+        mode: ingress
+    deploy:
+      replicas: 3
+      update_config:
+        parallelism: 1
+        delay: 5s
+      restart_policy:
+        condition: on-failure
+      resources:
+        limits:
+          cpus: '0.20'
+          memory: 128M

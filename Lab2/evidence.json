@@ -1,0 +1,33 @@
+{
+  "student_id": "335189",
+  "run_id": "before-mwmy6fb3-b52e16",
+  "first_error_time_utc": "2026-11-19T02:44:08Z",
+  "users_affected": 100,
+  "failing_service": "orders",
+  "root_cause_class": "missing_db_index",
+  "key_metric": {
+    "query": "max_over_time(db_pool_in_use[15m])",
+    "peak_value": 30
+  },
+  "trap_class": "metric_scrape_gap",
+  "trace_ids": [
+    "6e9fec512c33cab819ee7eb6dc5f6fd3"
+  ],
+  "changes": [
+    {
+      "what": "db_index",
+      "old": "none",
+      "new": "idx_orders_user_id"
+    },
+    {
+      "what": "postgres_cpu_limit",
+      "old": "0.5",
+      "new": "2.0"
+    },
+    {
+      "what": "prometheus_scrape_interval",
+      "old": "60s",
+      "new": "15s"
+    }
+  ]
+}

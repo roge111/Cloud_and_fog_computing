@@ -1,0 +1,5 @@
+root       25338   25205   25338  0    1 15:14 ?        00:00:00 bash -c time bash /app/benchmark.sh > /app/container_run.txt 2>&1
+root       25344   25338   25344  0    1 15:14 ?        00:00:00 bash /app/benchmark.sh
+root       25348   25344   25348  4    3 15:14 ?        00:00:00 dd if=/dev/zero of=/tmp/io_bench/testfile bs=4k count=25600 oflag=dsync
+root       25348   25344   25349  0    3 15:14 ?        00:00:00 dd if=/dev/zero of=/tmp/io_bench/testfile bs=4k count=25600 oflag=dsync
+root       25348   25344   25350  0    3 15:14 ?        00:00:00 dd if=/dev/zero of=/tmp/io_bench/testfile bs=4k count=25600 oflag=dsync

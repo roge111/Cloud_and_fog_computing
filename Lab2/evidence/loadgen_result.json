@@ -1,0 +1,14 @@
+{
+  "phase": "before",
+  "run_id": "before-mwmy6fb3-b52e16",
+  "seed_tag": "44a70ceab6fcb993",
+  "n_total": 2285,
+  "n_5xx": 1507,
+  "users_affected": 100,
+  "first_5xx_utc": "2026-11-19T02:44:08Z",
+  "start_utc": "2026-11-19T02:43:37Z",
+  "end_utc": "2026-11-19T02:45:07Z",
+  "burst_start_utc": "2026-11-19T02:44:04Z",
+  "p95_ms": 4004,
+  "sig": "33ec3c6c73c9058ee59d86583689b462aecd44b288c146519b09e1d7baa1a21f"
+}

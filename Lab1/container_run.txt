@@ -1,0 +1,11 @@
+[1/2] Writing 100MB in 4KB blocks (sync)...
+25600+0 records in
+25600+0 records out
+104857600 bytes (105 MB, 100 MiB) copied, 28.7919 s, 3.6 MB/s
+[2/2] Reading 100MB in 4KB blocks...
+/app/benchmark.sh: line 18: /proc/sys/vm/drop_caches: Read-only file system
+(drop_caches skipped — no permission)
+25600+0 records in
+25600+0 records out
+104857600 bytes (105 MB, 100 MiB) copied, 1.75574 s, 60 MB/s
+=== End IO Workload ===
